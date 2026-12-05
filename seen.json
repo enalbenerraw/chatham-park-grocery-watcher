@@ -1,6 +1,6 @@
 {
   "last_heartbeat": "2026-11-23",
-  "last_run": "2026-12-04T14:44:23-05:00",
+  "last_run": "2026-12-05T14:37:42-05:00",
   "pending_low": [],
   "scanned_docs": {
     "09142026-566": "2026-10-27",
@@ -11,8 +11,8 @@
     "11092026-579": "2026-11-09",
     "11162026-581": "2026-11-16",
     "12022026-584": "2026-11-29",
-    "12082026-585": "2026-12-04",
-    "12142026-586": "2026-12-04"
+    "12082026-585": "2026-12-05",
+    "12142026-586": "2026-12-05"
   },
   "sent": {
     "doc:11162026-581:lowes foods": {
@@ -26,6 +26,12 @@
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5JNzBfTVJ0R3ByemFjUkRYVEpRQkRlNm8ybDc5OFlSdzZlQ25lZzJTNW5pY25LSEpfTzhtaTdrenF4TENrckhrLVZLRmhEcHlpZlkyYzJ3V2xVOFNKQXZfN1FfcU1MZXhxWXNJNkdsUVlob1kyM1k00gF3QVVfeXFMUGZPYk9sWjgzSWE2bFNpaDZocVdVQjkyM21lN0tSTEpVVllBSmxyc0VRc1A3bVZIWk1iZHBqVXhPNW9WUWNEekZwQUlkTDBQTUREWER2ellEYjQ0NGFGYU5oQlNmY2E4ZW90TFJMb2pGQjRpdVhUVnM?oc=5",
       "status": "sent",
       "title": "North Hills, Hillsborough Street and Pittsboro restaurants go out of business"
+    },
+    "title:2f2e9bbbe7990827": {
+      "date": "2026-12-05",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONzdSR3pGMmpWSkstVFNORkpmclM0VUlMZno0NUJLTXFoTHdaS1Iwa0YxbzA0OUU5QmNER1FoTUMwTm9ySmx5OXQydkl5b19SeEdZVHBiMnl0V21NakJ5NHRfUkh4a05oNFQwQ1F5NUk5VWgtUlEzQXgwQTZ1YXQ1cEZXd01IdnZzX1pVc1NZT2QwVXN6ZTgzQVRwSkhTWUJ4MDJDQm9wWnV3QXRFcHg5R3BXb0RuMWNzUFRGX2JRTdIBxAFBVV95cUxOYWFBZFFFZzJhZkRSTGJCNzdnYWxaanI2Uks3a3BkU1ZZamNYNGZ0WE1zTmh2N2xMSkV2U19pcnlnZFJ0ZWhKclZSbU9XTFNQTmFGemIxNGZKeEgwVEtHVF9OVGgtZDlFTWs1RVZXSU9yQUh2Rkk5WU9fMW05Rm0temtGUjdSZzhRQm5FdDI5ampXWkc3NWd1WU9rSGJTbldJQkZZcGk0ZWNiVENPaUg4dG0wMllwVW1XenZ3Q2ljX0txdmdQ?oc=5",
+      "status": "sent",
+      "title": "North Carolina blacksmith rebuilds shop in Pittsboro after losing fianc\u00e9e to Helene"
     },
     "title:3f1bbcebb052ac14": {
       "date": "2026-10-28",
@@ -123,6 +129,12 @@
       "status": "sent",
       "title": "Chatham Park maps next growth wave: 4,700 lots, new village center and major medical expansion"
     },
+    "titlelink:cf05e60b1dc80999": {
+      "date": "2026-12-05",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONzdSR3pGMmpWSkstVFNORkpmclM0VUlMZno0NUJLTXFoTHdaS1Iwa0YxbzA0OUU5QmNER1FoTUMwTm9ySmx5OXQydkl5b19SeEdZVHBiMnl0V21NakJ5NHRfUkh4a05oNFQwQ1F5NUk5VWgtUlEzQXgwQTZ1YXQ1cEZXd01IdnZzX1pVc1NZT2QwVXN6ZTgzQVRwSkhTWUJ4MDJDQm9wWnV3QXRFcHg5R3BXb0RuMWNzUFRGX2JRTdIBxAFBVV95cUxOYWFBZFFFZzJhZkRSTGJCNzdnYWxaanI2Uks3a3BkU1ZZamNYNGZ0WE1zTmh2N2xMSkV2U19pcnlnZFJ0ZWhKclZSbU9XTFNQTmFGemIxNGZKeEgwVEtHVF9OVGgtZDlFTWs1RVZXSU9yQUh2Rkk5WU9fMW05Rm0temtGUjdSZzhRQm5FdDI5ampXWkc3NWd1WU9rSGJTbldJQkZZcGk0ZWNiVENPaUg4dG0wMllwVW1XenZ3Q2ljX0txdmdQ?oc=5",
+      "status": "sent",
+      "title": "North Carolina blacksmith rebuilds shop in Pittsboro after losing fianc\u00e9e to Helene"
+    },
     "titlelink:e5c5b30a6d71bb0c": {
       "date": "2026-11-20",
       "link": "https://chathamjournal.com/2026/11/19/hunger-in-chatham-county-400-volunteers-42-more-visits-to-coras-pantries/",
@@ -170,6 +182,12 @@
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOGFKdEhHV0IxTjMwVnlERDJaelZSR01hZnFMckRGYkRoVVp2M0FiOHg1OU1BZ3F1SFg1UmZ5V0JwSWJUSElTYkdiSEYwTzlRc3FyWGF3bFpIUHh6Z0dEdXBMWFBkLXg3T3dYNXlXRmg4MTRRVUJCcGQ2SEFYQUV4Rnh2VUhTcl810gGIAUFVX3lxTE9DYTdDTnR5c1hmbVc2SEUxSTIybktXQmZiSF9iUjZ1aHRPQUNya1ZfQ0ktdjhOSjFZdVdGMHJ2RXduOTh4Z3BXdzY1alBoRzZVQWxTYVl2NWY3UGlCTnFiZzZYdjEyZTdjVFd6Mk1US2pXaENBUERKeUlLZlhNY2xkek52N3czNzI?oc=5",
       "status": "sent",
       "title": "Chatham Park recruits world-class golf course designer for South Village project"
+    },
+    "url:https://news.google.com/rss/articles/CBMivwFBVV95cUxONzdSR3pGMmpWSkstVFNORkpmclM0VUlMZno0NUJLTXFoTHdaS1Iwa0YxbzA0OUU5QmNER1FoTUMwTm9ySmx5OXQydkl5b19SeEdZVHBiMnl0V21NakJ5NHRfUkh4a05oNFQwQ1F5NUk5VWgtUlEzQXgwQTZ1YXQ1cEZXd01IdnZzX1pVc1NZT2QwVXN6ZTgzQVRwSkhTWUJ4MDJDQm9wWnV3QXRFcHg5R3BXb0RuMWNzUFRGX2JRTdIBxAFBVV95cUxOYWFBZFFFZzJhZkRSTGJCNzdnYWxaanI2Uks3a3BkU1ZZamNYNGZ0WE1zTmh2N2xMSkV2U19pcnlnZFJ0ZWhKclZSbU9XTFNQTmFGemIxNGZKeEgwVEtHVF9OVGgtZDlFTWs1RVZXSU9yQUh2Rkk5WU9fMW05Rm0temtGUjdSZzhRQm5FdDI5ampXWkc3NWd1WU9rSGJTbldJQkZZcGk0ZWNiVENPaUg4dG0wMllwVW1XenZ3Q2ljX0txdmdQ?oc=5": {
+      "date": "2026-12-05",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONzdSR3pGMmpWSkstVFNORkpmclM0VUlMZno0NUJLTXFoTHdaS1Iwa0YxbzA0OUU5QmNER1FoTUMwTm9ySmx5OXQydkl5b19SeEdZVHBiMnl0V21NakJ5NHRfUkh4a05oNFQwQ1F5NUk5VWgtUlEzQXgwQTZ1YXQ1cEZXd01IdnZzX1pVc1NZT2QwVXN6ZTgzQVRwSkhTWUJ4MDJDQm9wWnV3QXRFcHg5R3BXb0RuMWNzUFRGX2JRTdIBxAFBVV95cUxOYWFBZFFFZzJhZkRSTGJCNzdnYWxaanI2Uks3a3BkU1ZZamNYNGZ0WE1zTmh2N2xMSkV2U19pcnlnZFJ0ZWhKclZSbU9XTFNQTmFGemIxNGZKeEgwVEtHVF9OVGgtZDlFTWs1RVZXSU9yQUh2Rkk5WU9fMW05Rm0temtGUjdSZzhRQm5FdDI5ampXWkc3NWd1WU9rSGJTbldJQkZZcGk0ZWNiVENPaUg4dG0wMllwVW1XenZ3Q2ljX0txdmdQ?oc=5",
+      "status": "sent",
+      "title": "North Carolina blacksmith rebuilds shop in Pittsboro after losing fianc\u00e9e to Helene"
     },
     "url:https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWTJ1YmxlMXZpN3FrTnNpUWNBSVQtOHJZNG83WmhHdGI0enpzN25INDJGbE5tRXJ6TWNfelNZNENCOW0wQ094Z21idDYyU3R4SlEwTTZReG5UdTF2bVgyMVhjeEctek1GeTlPX205S1hlVFl0SldQWEk4NFotMmNfNnBqZ19IR1ZIWFNSbC1vNUlmc3hOT1hqekNNdXNFZTZ4R0g2X3poaVl5UGZEUDVlZjlDTXhLUU5qMlVUZEdGMkx0QXR5NWRHZw?oc=5": {
       "date": "2026-10-27",
