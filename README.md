@@ -1,8 +1,27 @@
 # Chatham Park Grocery Watcher
 
+[![Chatham Park grocery watch](https://github.com/enalbenerraw/chatham-park-grocery-watcher/actions/workflows/watch.yml/badge.svg)](https://github.com/enalbenerraw/chatham-park-grocery-watcher/actions/workflows/watch.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 A small robot that checks the web every morning and emails you when there is news about which grocery chain is coming to the new mixed-use center near the Chatham Park YMCA in Pittsboro, NC. It runs free on GitHub Actions, so no computer needs to stay on.
 
 It was built for one question in one town, but every keyword and source lives in `config.yaml`. To watch for something else (a new restaurant, a rezoning, a school site), see [Adapting it to track something else](#adapting-it-to-track-something-else).
+
+## How it works
+
+1. **Search.** Every morning, GitHub Actions runs `watcher.py` against Google News, three local news feeds, and the Town of Pittsboro agenda packets.
+2. **Match.** It keeps only items that name a place and a grocery term together.
+3. **Remember.** It skips anything already sent, using `seen.json`, which the workflow saves back to the repository after each run.
+4. **Email.** If something new turned up, it sends one digest. If not, it stays quiet, apart from a weekly "still running" note.
+
+One Python script, one settings file, no server, no database, no cost.
+
+| File | What it is |
+|---|---|
+| `config.yaml` | Every keyword, source, and email setting. The only file most people edit. |
+| `.github/workflows/watch.yml` | The daily schedule and the manual run modes. |
+| `watcher.py` | The program. |
+| `seen.json` | The watcher's memory of what it already sent. |
+| `test_watcher.py` | Offline tests. |
 
 ## What it checks
 
